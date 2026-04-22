@@ -1,0 +1,15 @@
+export const COMPETITIONS = [
+  { id: 2021, code: 'PL',  name: 'Premier League',       flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿' },
+  { id: 2014, code: 'PD',  name: 'La Liga',               flag: '🇪🇸' },
+  { id: 2002, code: 'BL1', name: 'Bundesliga',            flag: '🇩🇪' },
+  { id: 2019, code: 'SA',  name: 'Serie A',               flag: '🇮🇹' },
+  { id: 2015, code: 'FL1', name: 'Ligue 1',               flag: '🇫🇷' },
+  { id: 2001, code: 'CL',  name: 'Champions League',      flag: '🏆' },
+  { id: 2016, code: 'ELC', name: 'Championship',          flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿' },
+  { id: 2003, code: 'DED', name: 'Eredivisie',            flag: '🇳🇱' },
+  { id: 2017, code: 'PPL', name: 'Primeira Liga',         flag: '🇵🇹' },
+  { id: 2013, code: 'BSA', name: 'Brasileirão',           flag: '🇧🇷' },
+  { id: 2152, code: 'CLI', name: 'Copa Libertadores',     flag: '🌎' },
+  { id: 2000, code: 'WC',  name: 'FIFA World Cup',        flag: '🌍' },
+  { id: 2018, code: 'EC',  name: 'European Championship', flag: '🇪🇺' },
+];

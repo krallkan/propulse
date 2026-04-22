@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "ProPulse",
+    "slug": "propulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#131313"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.propulse.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#131313"
+      },
+      "package": "com.propulse.app"
+    },
+    "scheme": "propulse",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#abd600"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7b59e755-efd7-4749-9a99-2a1900d1a85a"
+      }
+    },
+    "owner": "kralkan"
+  }
+}
